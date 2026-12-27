@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | Road Damage AI for EVs</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="icon" href="assets/icons/logo.svg">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/dashboard.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body data-page="index"><main>
+<section class="hero"><h1>AI-Based Road Damage Detection for EVs</h1><p>Scan a road photo in your browser, find potholes and cracks, and get a driving alert before the damage reaches your battery pack.</p><a class="btn" href="#about">Get Started</a> <a class="btn alt" href="detect.html">Start Detection</a></section>
+<h2>Dashboard</h2><div id="stats" class="grid"></div>
+<h2>Recent detections</h2><div id="recent" class="card"></div>
+<h2 id="about">Objectives</h2><div class="card">Detect potholes and cracks from images, rate road condition, warn EV drivers, and keep a searchable record.</div>
+<h2>Features</h2><div class="grid"><div class="card"><i class="bi bi-upload"></i>Image upload</div><div class="card"><i class="bi bi-camera"></i>Webcam capture</div><div class="card"><i class="bi bi-exclamation-triangle"></i>Driver alerts</div><div class="card"><i class="bi bi-bar-chart"></i>Analytics</div></div>
+<h2>How it works</h2><ol class="card"><li>Upload or capture a road image.</li><li>A TensorFlow.js model finds damage.</li><li>The road is rated Good, Moderate or Poor.</li><li>The result is saved on this device.</li></ol>
+</main>
+<script src="js/app.js"></script>
+</body></html>

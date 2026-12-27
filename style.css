@@ -1,0 +1,9 @@
+:root{--navy:#0a1836;--cyan:#22c7e8;--green:#1fbf75;--line:#d9e3f2}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 "Segoe UI",system-ui,sans-serif;background:#f3f6fb;color:var(--navy)}
+main{padding:1.5rem}img,video,canvas{max-width:100%}
+.hero{color:#fff;padding:4rem 2rem;border-radius:16px;background:linear-gradient(90deg,#0a1836ee,#0a183699),url(../assets/images/road.svg) center/cover}
+.hero h1{font-size:2.4rem;line-height:1.15;max-width:18ch;margin:0}.hero p{max-width:55ch}
+.btn{display:inline-block;border:0;border-radius:8px;padding:.6rem 1.1rem;background:var(--cyan);color:var(--navy);font-weight:600;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}.btn:disabled{opacity:.5;cursor:default}.alt{background:var(--green)}.danger{background:#c62f3b;color:#fff}
+input,select,textarea{font:inherit;padding:.5rem;border:1px solid var(--line);border-radius:6px;margin:.3rem;max-width:100%}
+form label{display:block}form input,form textarea{display:block;width:100%;margin:.2rem 0 .8rem}
